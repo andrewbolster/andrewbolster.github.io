@@ -41,6 +41,10 @@ jobs:
         uses: actions/configure-pages@v5
 
 
+      # The base URL comes from hugo.toml (https://andrewbolster.info/). Do not pass
+      # steps.pages.outputs.base_url here: GitHub reports http:// for this site while
+      # "Enforce HTTPS" is off, which put http:// URLs in the sitemap, llms.txt, the
+      # feed and every canonical/Open Graph tag at the origin.
       - name: Build with Hugo
         env:
           HUGO_CACHEDIR: ${{ runner.temp }}/hugo_cache
@@ -49,8 +53,14 @@ jobs:
         run: |
           hugo \
             --gc \
-            --minify \
-            --baseURL "${{ steps.pages.outputs.base_url }}/"
+            --minify
+
+      - name: Check the sitemap uses https
+        run: |
+          if grep -q '<loc>http://' public/sitemap.xml; then
+            echo "sitemap.xml contains http:// URLs; the build used a non-https baseURL" >&2
+            exit 1
+          fi
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
