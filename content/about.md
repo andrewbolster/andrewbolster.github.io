@@ -50,13 +50,21 @@ A sucker for Doctor Who, Scottish and Japanese Whiskey, Craft Beer, any movies i
   * :fountain_pen: [The AI Bubble Isn't Bursting. Its Reflections Are.](https://aijourn.com/the-ai-bubble-isnt-bursting-its-reflections-are/) - The AI Journal - Author
   * :fountain_pen: [The Code Doesn't Care Who Wrote It: Why Context, Not AI Fear, Will Define Modern Application Security](https://devops.com/the-code-doesnt-care-who-wrote-it-why-context-not-ai-fear-will-define-modern-application-security/) - DevOps.com - Author
   * :fountain_pen: ["AI didn't invent new classes of risk. It poured fuel onto existing ones."](https://www.machine.news/ai-classes-of-risk-it-poured-fuel-onto-existing-ones/) - Machine - Author
+  * :speech_balloon: [Claude Model Builds Exploits Across Major Browsers & OSes](https://www.darkreading.com/application-security/claude-model-exploits-major-browsers-oses) - Dark Reading - Commentary
+  * :speech_balloon: [Why the US imposed export controls on Anthropic's Fable and Mythos models – and why they've been lifted](https://www.itpro.com/technology/artificial-intelligence/why-the-us-imposed-export-controls-on-anthropics-fable-and-mythos-models-and-why-theyve-been-lifted) - ITPro - Commentary
+  * :speech_balloon: [What US AI Restrictions Mean for UK Security Leaders](https://insight.scmagazineuk.com/what-us-ai-restrictions-mean-for-uk-security-leaders) - SC Magazine UK - Commentary
+  * :speech_balloon: [2027 cybersecurity predictions](https://thecyberwire.com/2027-cybersecurity-predictions) - The CyberWire - Commentary
   * :speech_balloon: [AI Pacing Debate: Security Experts Say the Fix Is Architecture, Not Diplomacy](https://www.secureworld.io/industry-news/ai-pacing-debate-security-experts-fix-architecture) - SecureWorld - Commentary
+  * :speech_balloon: ['Rogue AI' Is Containment Failures, Built by Humans](https://www.secureworld.io/industry-news/rogue-ai-containment-failures) - SecureWorld - Commentary
   * :speech_balloon: [Researchers hijack popular AI agents from Anthropic, Google, and Microsoft: vendors choose to stay silent](https://cybernews.com/security/ai-agents-github-prompt-injection-pattern/) - Cybernews - Commentary
+  * :speech_balloon: [Claudy Day Forecast: Chat Data Theft](https://www.bankinfosecurity.com/claudy-day-forecast-chat-data-theft-a-31059) - Bank Info Security (ISMG) - Commentary
   * :speech_balloon: [Researchers Say Claude Flaws Could Be Chained to Silently Exfiltrate User Data](https://securitybuzz.com/cybersecurity-news/researchers-say-claude-flaws-could-be-chained-to-silently-exfiltrate-user-data/) - SecurityBuzz - Commentary
   * :speech_balloon: [New research from Check Point has uncovered critical vulnerabilities in Claude Code](https://www.mbtmag.com/cybersecurity/article/22961480/new-research-from-check-point-has-uncovered-critical-vulnerabilities-in-claude-code) - Manufacturing Business Technology - Commentary
   * :speech_balloon: [Claude Code Critical Flaws Allowed RCE and API Token Theft](https://www.technadu.com/claude-code-critical-flaws-allowed-rce-and-api-token-theft-ai-development-security-risks-exposed/621031/) - Tech Nadu - Commentary
+  * :speech_balloon: [Claude.ai: The Claudy Day Vulnerability Chains Prompt Injection, Open Redirects, and Data Exfiltration](https://www.technadu.com/claude-ai-the-claudy-day-vulnerability-chains-prompt-injection-open-redirects-and-data-exfiltration/623668/) - Tech Nadu - Commentary
   * :speech_balloon: [73% of CISOs more likely to consider AI-enabled security solution](https://www.csoonline.com/article/4120218/73-of-cisos-more-likely-to-consider-ai-enabled-security-solution.html) - CSO Online - Commentary
   * :speech_balloon: [The dark side of the ChatGPT caricature craze where experts warn people to 'stop feeding all your data to strangers'](https://www.thesun.co.uk/fabulous/38177600/chatgpt-caricature-craze-experts-warn-stop-feeding-data/) - The Sun - Commentary
+  * :speech_balloon: ["Claudy Day" Flaws Allow Data Theft via Fake Claude AI Ads, Report](https://hackread.com/claudy-day-flaws-data-theft-fake-claude-ai-ads/) - HackRead - Commentary
 * 2025
   * :speaking_head: Building Beyond Buzzwords: Real AI, Real Security - [Gartner Security & Risk Management Summit 2025](https://www.gartner.com/en/conferences/emea/security-risk-management-uk) - Speaker
   * :movie_camera: [AI scaling requires data governance framework integration](https://www.bankinfosecurity.com/ai-scaling-requires-data-governance-framework-integration-a-29526) - Bank Info Security (ISMG) @ Gartner SRM - Interview
@@ -65,27 +73,38 @@ A sucker for Doctor Who, Scottish and Japanese Whiskey, Craft Beer, any movies i
   * :speech_balloon: [Open Source "b3" Benchmark to Boost LLM Security for Agents](https://www.infosecurity-magazine.com/news/open-source-b3-benchmark-security/) - Infosecurity Magazine - Commentary
   * :speech_balloon: [The Human Factor: Redefining Cybersecurity In The Age Of AI](https://www.forbes.com/sites/tonybradley/2025/03/21/the-human-factor-redefining-cybersecurity-in-the-age-of-ai/) - Forbes - Commentary
   * :speech_balloon: [Trump Administration Issues New AI Executive Order](https://www.securitymagazine.com/articles/102047-trump-administration-issues-new-ai-executive-order) - Security Magazine - Commentary
+  * :speech_balloon: [US Declines International AI Declaration, Security Leaders Discuss](https://www.securitymagazine.com/articles/101381-us-declines-international-ai-declaration-security-leaders-discuss) - Security Magazine - Commentary
+  * :speech_balloon: [DeepSeek: What to know about the Chinese artificial intelligence model](https://www.securitymagazine.com/articles/101337-deepseek-what-to-know-about-the-chinese-artificial-intelligence-model) - Security Magazine - Commentary
   * :speech_balloon: [The Codex Trap: Silent Config File Hijacks Dev Workflows](https://securitybuzz.com/cybersecurity-news/the-codex-trap-silent-config-file-hijacks-dev-workflows/) - Security Buzz - Commentary
   * :speech_balloon: [Codex CLI Flaw Allowed Silent Remote Code Execution Through Malicious Repository Configurations](https://www.technadu.com/codex-cli-flaw-allowed-silent-remote-code-execution-through-malicious-repository-configurations/614994/) - Tech Nadu - Commentary
   * :speech_balloon: [ChatGPT Search Is Now Free To Use Without An Account—Is It Safe?](https://www.forbes.com/sites/kateoflahertyuk/2025/02/07/chatgpt-search-is-now-free-to-use-without-an-account-is-it-safe/) - Forbes - Commentary
+  * :speech_balloon: [UK and US reject Paris AI summit agreement as "Atlantic rift" on regulation grows](https://www.itpro.com/technology/artificial-intelligence/uk-and-us-reject-paris-ai-summit-agreement-as-atlantic-rift-on-regulation-grows) - ITPro - Commentary
   * :speech_balloon: [AI Appreciation Day: What the Experts Have to Say](https://informationsecuritybuzz.com/ai-appreciation-day-what-the-experts-have-to-say/) - Information Security Buzz - Commentary
   * :speech_balloon: [AI Agents Will Cut Account Exploit Time](https://informationsecuritybuzz.com/ai-agents-wil-cut-account-exploit-time/) - Information Security Buzz - Commentary
   * :speech_balloon: [New AI "Agents" Could Help Bad Actors Launch Attacks](https://informationsecuritybuzz.com/new-ai-agents-could-help-bad-actors-launch-attacks/) - Information Security Buzz - Commentary
   * :speech_balloon: [AI Appreciation Day: Celebrating Progress, Embracing Responsibility](https://www.itsecurityguru.org/2025/07/16/ai-appreciation-day-celebrating-progress-embracing-responsibility/) - ITSecurityGuru - Commentary
+  * :speech_balloon: [AI Appreciation Day Quotes and Commentary from Industry Experts in 2025](https://solutionsreview.com/ai-appreciation-day-quotes-and-commentary-from-industry-experts-in-2025/) - Solutions Review - Commentary
+  * :speech_balloon: [AI Appreciation Day!](https://radicaldatascience.wordpress.com/2025/07/16/ai-appreciation-day/) - Radical Data Science - Commentary
   * :speech_balloon: :movie_camera: ["How Do We Manage The Risks Introduced By Agents?"](https://www.youtube.com/watch?v=DsFfcwuStBQ) - [Infosecurity Europe 2025](https://www.infosecurityeurope.com/) - Interview
   * :speaking_head: [Building Beyond Buzzwords: Productionising AI in Cybersecurity](https://blackduck.sharefile.com/d-s90c8d381915f4aa5976e310aa41d557b) - [Dublin Tech Summit](https://dublintechsummit.tech/) - Speaker
   * :speech_balloon: [Agentic AI is facing an identity crisis and no one knows how to solve it](https://www.machine.news/agentic-ai-is-facing-an-identity-crisis-and-no-one-knows-how-to-solve-it/) - Machine News - Commentary
   * :speech_balloon: [Degenerative AI: ChatGPT jailbreaking, the NSFW underground and an emerging global threat](https://www.machine.news/degenerative-ai-jailbreaking-chatgpt-sora-openai/) - Machine News - Commentary
+  * :speech_balloon: [CISA's new rules to fight "formidable" cyber adversary China](https://www.machine.news/cisa-plan-china-volt-salt-typhoon/) - Machine - Commentary
   * :speech_balloon: [Vibe Coding: What Autonomous Code Means for AppSec](https://www.reversinglabs.com/blog/vibe-coding-what-autonomous-code-means-for-appsec) - ReversingLabs - Commentary
   * :speech_balloon: [AI Agents Are Weaponizing at Speed: Gartner Warns of 50% Faster Exploits by 2027](https://securitybuzz.com/cybersecurity-news/ai-agents-are-weaponizing-at-speed-gartner-warns-of-50-faster-exploits-by-2027/) - SecurityBuzz - Commentary
   * :speech_balloon: [AI Agents on Autopilot: OpenAI’s Operator Can Be Exploited for Cyberattacks](https://securitybuzz.com/cybersecurity-news/ai-agents-on-autopilot-openais-operator-can-be-exploited-for-cyberattacks/) - SecurityBuzz - Commentary
+  * :speech_balloon: [Divergent Paths Emerge as US and UK Decline AI Action Summit Declaration](https://securitybuzz.com/cybersecurity-news/divergent-paths-emerge-as-us-and-uk-decline-ai-action-summit-declaration/) - Security Buzz - Commentary
   * :speech_balloon: [Vibe Coding: What Automating Development Means for AppSec](https://securityboulevard.com/2025/04/vibe-coding-what-automating-development-means-for-appsec/) - Security Boulevard - Commentary
   * :speech_balloon: [Why SLMs Could Be a Big Deal for Businesses Looking for an Edge](https://www.computerweekly.com/feature/Why-SLMs-could-be-a-big-deal-for-businesses-looking-for-an-edge) - Computer Weekly - Commentary
-  * :speech_balloon: [Why SLMs Could Be a Big Deal for Businesses Looking for an Edge (World of Software)](https://worldofsoftware.org/why-slms-could-be-a-big-deal-for-businesses-looking-for-an-edge-computer-weekly/) - World of Software - Commentary
-  * :speech_balloon: [Dlaczego SLM Może Być Wielką Sprawą Dla Firm Szukających Przewagi](https://cyberfeed.pl/dlaczego-slm-moze-byc-wielka-sprawa-dla-firm-szukajacych-przewagi/) - CyberFeed - Commentary
   * :speech_balloon: [Chinese AI App DeepSeek Rattles Tech Markets](https://www.technewsworld.com/story/chinese-ai-app-deepseek-rattles-tech-markets-179551.html) - TechNewsWorld - Commentary
+  * :speech_balloon: [Making Good on the Promise of Open Source AI](https://thenewstack.io/making-good-on-the-promise-of-open-source-ai/) - The New Stack - Commentary
+  * :speech_balloon: [Markets Plummet Amid Surprise AI Breakthrough from China's DeepSeek](https://www.secureworld.io/industry-news/market-plummets-china-deepseek-ai) - SecureWorld - Commentary
+  * :speech_balloon: [DeepSeek, Microsoft, SAP, Rockwell Automation](https://www.processexcellencenetwork.com/ai/news/deepseek-open-source-ai-model-stuns-global-tech-landscape) - PEX Network - Commentary
   * :speech_balloon: [UK and US refuse to sign international AI declaration](https://informationsecuritybuzz.com/uk-us-refuse-to-sign-ai-declaration/) - Information Security Buzz - Commentary
   * :speech_balloon: [AI aggregator OmniGPT reportedly breached, leaking sensitive user data online](https://siliconangle.com/2025/02/12/ai-aggregator-omnigpt-reportedly-breached-sensitive-user-data-leaked-online/) - SiliconANGLE - Commentary
+  * :speech_balloon: [OmniGPT Data Breach Exposes 30,000 Users and Millions of Chat Messages](https://www.secureworld.io/industry-news/omnigpt-massive-data-breach) - SecureWorld - Commentary
+  * :speech_balloon: [OmniGPT AI Chatbot Alleged Breach: Hacker Leaks User Data, 34M Messages](https://hackread.com/omnigpt-ai-chatbot-breach-hacker-leak-user-data-messages/) - HackRead - Commentary
+  * :speech_balloon: [Paris AI summit: Vance opposes over-regulation, US and UK refuse to sign international agreement](https://techinformed.com/ai-action-summit-vance-opposes-over-regulation/) - TechInformed - Commentary
   * :speech_balloon: [OpenAI Codex CLI patch closes major supply chain vulnerability](https://www.developer-tech.com/news/openai-codex-cli-patch-closes-major-supply-chain-vulnerability/) - Developer-Tech - Commentary
   * :speech_balloon: [DeepSeek and Cybersecurity: What Tech Pros Should Know](https://www.dice.com/career-advice/deepseek-and-cybersecurity-what-tech-pros-should-know) - Dice - Commentary
   * :speech_balloon: [Blackstone defends data centre investment vision amid DeepSeek AI disruption](https://www.techerati.com/news-hub/blackstone-defends-data-centre-investment-vision-amid-deepseek-ai-disruption/) - Techerati - Commentary
@@ -96,6 +115,8 @@ A sucker for Doctor Who, Scottish and Japanese Whiskey, Craft Beer, any movies i
   * :speech_balloon: [CISA Launches AI Sharing Playbook](https://insight.scmagazineuk.com/cisa-launches-ai-sharing-playbook) - SCMagazine - Commentary
   * :speech_balloon: [Attackers Exploit Grok AI to Spread Malware via Promoted Ads](https://informationsecuritybuzz.com/attackers-exploit-grok-ai-to-spread-malware-via-promoted-ads/) - Information Security Buzz - Commentary
   * :speech_balloon: [Bad actors exploit X's Grok to run 'racy' malvertising campaign](https://www.scworld.com/news/bad-actors-exploit-xs-grok-to-run-racy-malvertising-campaign) - SC World - Commentary
+  * :speech_balloon: [Hackers Exploit Grok AI to Spread Malware Through Promoted Ads](https://www.secureworld.io/industry-news/hackers-exploit-grok-ai-malware) - SecureWorld - Commentary
+  * :speech_balloon: [Scammers Exploit Grok AI With Video Ad Scam to Push Malware on X](https://hackread.com/scammers-exploit-grok-ai-video-ad-scam-x-malware/) - HackRead - Commentary
 
 
 * 2024
@@ -106,12 +127,14 @@ A sucker for Doctor Who, Scottish and Japanese Whiskey, Craft Beer, any movies i
   * :speech_balloon: [Generative KI hat enorme Auswirkungen auf Softwareentwicklung und Softwaresicherheit ](https://ap-verlag.de/generative-ki-hat-enorme-auswirkungen-auf-softwareentwicklung-und-softwaresicherheit/86448/) - ManageIt - Guest Publication of [Blog Post](/2024/02/generative-ai-impact-on-software-development-and-security)
   * :fountain_pen: [Generative AI has a huge impact on software development and software security](https://www.teiss.co.uk/artificial-intelligence/generative-ai-software-development-and-security) - Teiss - Guest Publication of [Blog Post](/2024/02/generative-ai-impact-on-software-development-and-security)
   * :speech_balloon: [ChatGPT Two Years On: Experts Weigh In](https://www.itsecurityguru.org/2024/12/11/chatgpt-two-years-on-experts-weigh-in/) - ITSecurityGuru - Commentary/Interview
-  * :speech_balloon: [Unmasking the ChatGPT Threat: How AI Raiders are Stealing Cash from Thousands!](https://centralrecorder.com/unmasking-the-chatgpt-threat-how-ai-raiders-are-stealing-cash-from-thousands/) - Central Recorder - Commentary/Interview
+  * :speech_balloon: [From Security to Industry Disruption: 3 Experts Predict AI’s Impact for 2025](https://thetechnational.com/security-to-industry-disruption-3-experts-predict-ais-impact-for-2025/) - The Technational - Commentary
+  * :speech_balloon: [Unmasking the ChatGPT Threat: How AI Raiders are Stealing Cash from Thousands!](https://web.archive.org/web/20241007195443/https://centralrecorder.com/unmasking-the-chatgpt-threat-how-ai-raiders-are-stealing-cash-from-thousands/) - Central Recorder - Commentary/Interview
   * :speech_balloon: [What is WRAP and how can it help train AI more efficiently? ](https://www.itpro.com/technology/artificial-intelligence/what-is-wrap-ai) - ITPro - Commentary/Interview
   * :speech_balloon: [AI Scientist LLM goes rogue: Creators warn of "significant risks" and "safety concerns"](https://www.thestack.technology/ai-scientist-llm-goes-rogue/) - The Stack - Commentary/Interview
   * :speech_balloon: [Microsoft Copilot could have serious vulnerabilities after researchers reveal data leak issues in RAG systems](https://www.itpro.com/technology/artificial-intelligence/microsoft-copilot-could-have-serious-vulnerabilities-after-researchers-reveal-data-leak-issues-in-rag-systems) - ITPro - Commentary/Interview
   * :speech_balloon: [Hackers are trying to exploit a new critical MOVEit vulnerability – here’s what you need to know](https://www.itpro.com/security/a-new-critical-moveit-vulnerability-is-being-exploited-by-hackers-heres-what-you-need-to-know) - ITPro - Commentary/Interview
   * :speech_balloon: [Data Privacy Day 2024](https://www.itsecurityguru.org/2024/01/26/data-privacy-day-2024-part-2/) - ITSecurityGuru - Commentary/Interview
+  * :speech_balloon: [Deploying AI systems - best practices](https://professionalsecurity.co.uk/news/government/deploying-ai-systems-best-practices/) - Professional Security Magazine - Commentary
 
 * 2023
   * :speaking_head: [BelTech 2023](https://www.beltech.co/) - Practical ML for Cyber Security - Speaker
